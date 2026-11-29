@@ -73,7 +73,7 @@ namespace Eggcellent.Services
 
                 new CleanCategory(
                     "Previous Windows Installation (Windows.old)",
-                    "Backup of your prior Windows install, kept in case you want to roll back — only remove this once you're sure you won't need to",
+                    "Backup of your prior Windows install.",
                     new[] { Path.Combine(systemDrive, "Windows.old") },
                     defaultSelected: false),
 
